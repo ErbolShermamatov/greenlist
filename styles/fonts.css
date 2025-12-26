@@ -1,0 +1,21 @@
+@font-face {
+    font-family: 'GT Super';
+    font-style: normal;
+    src: 
+        local('GT-Super-Text-Black'),
+        url('../fonts/GT-Super-Text-Black.woff2'), format('woff2'),
+        url('../fonts/GT-Super-Text-Black.woff'), format('woff'),
+        url('../fonts/GT-Super-Text-Black.eot'), format('eot');
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Roboto';
+    font-style: normal;
+    src: 
+        local('Roboto-Regular'),
+        url('../fonts/Roboto-Regular.woff2'), format('woff2'),
+        url('../fonts/Roboto-Regular.woff'), format('woff'),
+        url('../fonts/Roboto-Regular.eot'), format('eot');
+    font-display: swap;
+}
